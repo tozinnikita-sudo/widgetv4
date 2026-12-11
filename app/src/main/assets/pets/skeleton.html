@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<style>
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    background: transparent; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  @keyframes skel-breathe {
+    0%, 100% { transform: translateY(0px) scale(1); }
+    50% { transform: translateY(-5px) scale(1.02); }
+  }
+  img {
+    max-width: 88%; max-height: 88%;
+    image-rendering: pixelated;
+    animation: skel-breathe 2.2s ease-in-out infinite;
+  }
+</style></head><body><img src="skeleton_clean.png" alt="Skeleton"/></body></html>

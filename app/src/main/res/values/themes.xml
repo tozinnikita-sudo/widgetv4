@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.StudyGlassWidget" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_obsidian</item>
+        <item name="android:navigationBarColor">@color/bg_obsidian</item>
+        <item name="android:windowBackground">@color/bg_obsidian</item>
+    </style>
+
+    <style name="Theme.StudyGlassPicker" parent="Theme.Material3.Dark">
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textSize">22sp</item>
+        <item name="colorControlNormal">#3DFFFFFF</item>
+    </style>
+</resources>
